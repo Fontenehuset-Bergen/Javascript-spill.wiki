@@ -39,19 +39,19 @@ Deretter må man ha en forståelse for hvordan man deler inn siden i forskjellig
 
 Sånt ser et vanlig oppsett ut:
 
-  <body>
-    <header>
-    </header>
-    <main>
-      <section>
-        <div>
+    <body>
+      <header>
+      </header>
+      <main>
+        <section>
+          <div>
 
-        </div>
-      </section>
-    </main>
-    <footer>
-    </footer>
-  </body>
+          </div>
+        </section>
+      </main>
+      <footer>
+      </footer>
+    </body>
 
 Og man må kunne legge til klasser og id på elementer
 
