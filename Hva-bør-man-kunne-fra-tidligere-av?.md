@@ -60,3 +60,104 @@ Og man må kunne legge til klasser og id på elementer
 
      <div id="example">
      </div>
+
+
+## CSS Kunnskaper
+
+### Selectors
+
+Selectors er det man bruker for å velge hva man skal endre style/utseende på. Man kan velge for eksempel velge alle h2 elementer og endrer farge til oransje:
+
+    h2 {
+      color: orange;
+    }
+
+Eller man kan velge alle med klassenavnet eksempelKlasseNavn, og endre fargen til grønn:
+
+     .eksempelKlasseNavn {
+      color: green;
+    }
+
+
+Eller velge det ene elementer med ID eksempelIdNavn og endre farge til blå
+
+    #eksempelIdNavn {
+      color: blue;
+    }
+
+
+Det kan også være lurt å ha en forståelse for å velge elementer innenfor elementer. Her velger denne kun alle h2 elementer som er under klassen . eksempelKlasseNavn
+
+    .eksempelKlasseNavn h2 {
+      color: yellow;
+    }
+
+### Vanlig styling
+
+Det er flere hundre forskjellige styling man kan gjøre, men her er eksempler på hva vi kommer til å bruke mest:
+
+color
+
+background-color
+
+display 
+
+  flex
+  * justify-content
+  * align-items
+  * flex-direction
+  * flex-wrap
+
+padding
+
+margin
+
+width
+
+height
+
+border
+
+animation
+
+## Javascript kunnskaper
+
+Dette dekker bare det vi har vært innom på det første Kodeloftet kurset.
+
+### Definere variabler - let og const
+
+Grunnleggende for Javascript, er å bruke og vite forskjellen på let og const, og vite hvilken typer dataformer vi har.
+
+const brukes til å definere noe som ikke kommer til å endre seg gjennom koden. Det kan for eksempel være størrelsen på et hinder, eller farten på figuren du skal spille
+
+let brukes til å definere noe som kommer til å endre seg. Dette kan for eksempel være hva poengsummen din er, hvor høyt du kan hoppe eller om du har tapt spillet.
+
+### datatyper
+
+Det er forskjellige datatyper som fungerer på egne måter, og har sine egne regler
+
+String eller ord er informasjon som lagres som det blir skrevet. Man skriver string innenfor hermetegn.
+
+ Dette kan være en melding som du kan hente fram når du taper, eller bruke det i console.log for å undersøke om en knapp fungerer.
+
+Tall er bare verdier skrevet som tall, og du kan endre denne verdien med å bruke for eksempel pluss, minus, dele og ganging. Det kan brukes til å for eksempel følge med på hvor mye penger du har, eller hvor mange liv du har igjen.
+
+Arrays
+
+### arrays
+
+### loops
+
+### if/else
+
+### setTimeout/setInterval
+
+
+
+
+### koble sammen med HTML
+
+### koble sammen med CSS
+
+
+
