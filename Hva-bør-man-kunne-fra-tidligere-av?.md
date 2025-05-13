@@ -1,0 +1,2 @@
+Her kommer mer informasjon om hva man trenger å vite for å kunne begynne med koding av spillene. 
+Alle teknikkene bygger på at du har dette som tidligere kunnskap, og vi skal prøve å lage en god oversikt gjennom denne Wikien, om hva du burde vite før du begynner å lære noe nytt.
