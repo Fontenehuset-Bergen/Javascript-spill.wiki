@@ -141,8 +141,8 @@ let brukes til å definere noe som kommer til å endre seg. Dette kan for eksemp
 
     Dette kommer da til å gi verdien på pris til 40
 
-    Her definerer vi først hva prisen på noe er med let, som gjør at vi kan endre prisen lengre nede i koden. I dette eksempelet, så dobles prisen lengre 
-    nede i koden, ofte gjennom en funksjon. 
+    Her definerer vi først hva prisen på noe er med let, som gjør at vi kan endre prisen lengre nede i koden. 
+    I dette eksempelet, så dobles prisen lengre nede i koden, ofte gjennom en funksjon. 
 
 
 ### datatyper
@@ -167,7 +167,7 @@ Tall er bare verdier skrevet som tall, og du kan endre denne verdien med å bruk
 
     Du kan kombinere tallet med +, -, * eller / for å gjøre de forskjellige regne metodene på tallet, som på en kalkulator.
 
-Arrays er en kort fortalt en samling av data. Her kan du lagre mange verdier innenfor samme variabel, som kan blir lagt til, endret på eller fjernet gjennom koden.
+Arrays er en kort fortalt en samling av data. Her kan du lagre mange verdier innenfor samme variabel, som kan blir lagt til, endret på eller fjernet gjennom koden. 
 
     const choices = ["rock", "paper", "scissors"]
 
@@ -177,6 +177,8 @@ Arrays er en kort fortalt en samling av data. Her kan du lagre mange verdier inn
     Hvis man ønsker å kun hente fram første verdien, så kan man skrive choices[0], ettersom telling innenfor Javascript som regel begynner på 0.
 
     Man kan også legge til ting i array, med å bruke choices.push("bomb"), for å legge til bomb på slutten av arrayen.
+
+En annen viktig del av array er bruk av .length, som gir deg den totale lengden på arrayet. console.log(choices.length) skriver 3 i console, som ofte blir brukt sammen med loops.
 
 ### Feilsøking med console.log()
 
@@ -191,6 +193,8 @@ Den funksjonen vi kommer til å bruke mest, er console.log() for å sjekke hvor 
 
     console.log(pris) kommer til å skrive verdien på hva prisen er.
 
+
+
 I dette eksempelet så sjekker vi både prisen før og etter vi endrer på den for å sjekke om den stemmer
 
     let pris = 20
@@ -200,6 +204,8 @@ I dette eksempelet så sjekker vi både prisen før og etter vi endrer på den f
         pris = pris * 2
 
     console.log(pris)    gir oss 40 i console
+
+
 
 I dette eksempelet sjekker vi både om knappen henter riktig element fra HTML, og sjekker om noe skjer når vi trykker på knappen
 
@@ -215,7 +221,55 @@ I dette eksempelet sjekker vi både om knappen henter riktig element fra HTML, o
     gir oss verdien `times2 knapp er trykket!` i console. Hvis den ikke vises her, så er det noe som må endres i koden
 
 
+
+### funksjoner
+
+For å få ting til å skje på nettsiden, så må vi skrive en del funksjoner. Som regel skriver vi bare funksjonen rett på siden, og henter den fram på et seinere punkt i koden.
+
+    function selectRock() {
+        console.log("Du har valgt stein!")
+    }
+
+    selectRock()
+
+    Her skriver vi først funksjonen for at når funksjonen selectRock() blir "aktivert", så skriver den `Du har valgt stein!` i console.
+    Her blir funksjonen selectRock() "aktivert" lengre nede i koden. 
+    I realiteten hadde selectRock() vært koblet til en knapp som brukeren kunne trykket på, som da gjør at funksjonen blir "aktivert"
+
+Det som kommer rett etter function, altså i dette tilfelle selectRock() er navnet på selve funksjonen som du kan velge selv. Man må derimot alltid ha () på slutten av navnet.
+
+
 ### loops
+
+Loops er noe som skjer gjentatte ganger, helt til et mål er nådd. Det kan for eksempel være at du vil gå igjennom hver verdi i en array, og legge til 5 på totalen.
+
+En "for loop" er det som blir brukt mest, hvor man kan endre spesifikke verdier gjennom hver loop, ofte brukt sammen med array.
+
+
+
+    let array = [2, 5, 7, 10]
+
+    for (let i = 0; array.length > i; i++) {
+        array[i] = array[i] + 5
+    }
+
+    console.log(array)    skriver arrayet som da har fått verdien [7, 10, 12, 15]
+    console.log(array.length)   skriver 4 i console, ettersom det er 4 verdier i array.
+
+    for loopen er delt inn i 3 deler. 
+    * Første del bestemmer at vi begynner tellingen på 0. ("i" blir oftes referert til som index)
+    * Andre del bestemmer hvor vi skal stoppe tellingen.
+    * Tredje del bestemmer hvor mye i verdien skal endre seg etter hver loop.
+    I dette tilfelle så begynner den tellingen på 0, og kjører helt til array.length er større enn i, som i dette tilfelle er 4. i++ betyr at den øker i 
+    verdien med 1 for hver gang den looper igjennom.
+    
+    Gjennom hver loop så endrer den "i" til å være verdien som "i" er på den loopen.
+    * Første loop: array[0] = array[0] + 5
+    * Andre loop: array[1] = array[1] + 5
+    * Tredje loop: array[2] = array[2] + 5
+    * Fjerde loop: array[3] = array[3] + 5
+    Og så stopper den fordi lengden på arrayet (4), ikke lengre er større enn i (som da har verdien 4)
+
 
 ### if/else
 
