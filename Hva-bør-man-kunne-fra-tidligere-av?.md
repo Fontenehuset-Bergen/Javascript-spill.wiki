@@ -273,6 +273,10 @@ En "for loop" er det som blir brukt mest, hvor man kan endre spesifikke verdier 
 
 ### if/else
 
+If/else er noe som ligger som regel i en funksjon, og blir brukt for å sjekke om noe har skjedd. Hvis den tingen har skjedd, så gjør den noe ekstra i koden.
+
+
+
 ### setTimeout/setInterval
 
 
