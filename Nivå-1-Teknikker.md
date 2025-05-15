@@ -1,11 +1,5 @@
 Dette blir en side som viser fram de enklere teknikkene som brukes innenfor koding av spill.
 
-# Timing 
-
-## setInterval()
-
-## setTimeout()
-
 # Math
 
 ## Math.floor + Math.random
@@ -21,3 +15,4 @@ Dette blir en side som viser fram de enklere teknikkene som brukes innenfor kodi
 # if statments
 
 ## sjekke mer kompliserte tilfeller
+
