@@ -20,18 +20,6 @@ Tredje er med animasjoner og siste er med ekstra funksjoner
 
 ***
 
-### Snake
-
-[Vercel link](https://snake-javascript-peach.vercel.app/)
-
-[GitHub link](https://github.com/Aquaday/snake-javascript)
-
-[Stackblitz link](https://stackblitz.com/~/github.com/Aquaday/snake-javascript)
-
-[Laget fra video av Kenny Yip Coding på Youtube](https://www.youtube.com/watch?v=baBq5GAL0_U)
-
-***
-
 ### Space Invaders
 
 [Vercel link](https://javascript-space-invaders.vercel.app/)
@@ -56,7 +44,19 @@ Tredje er med animasjoner og siste er med ekstra funksjoner
 
 ***
 
+### Snake
 
+Snake spillet bruke canvas, som blir det som nivå 2 kommer til å være mest av.
+
+[Vercel link](https://snake-javascript-peach.vercel.app/)
+
+[GitHub link](https://github.com/Aquaday/snake-javascript)
+
+[Stackblitz link](https://stackblitz.com/~/github.com/Aquaday/snake-javascript)
+
+[Laget fra video av Kenny Yip Coding på Youtube](https://www.youtube.com/watch?v=baBq5GAL0_U)
+
+***
 
 # Eksempler på youtube
 
