@@ -1,8 +1,8 @@
 # Velkommen!
 
-På denne Wikien, finner du teknikker som blir brukt innenfor koding av spill, sammen med eksempler på hvor det kan blir brukt.
+På denne Wikien, finner du teknikker som vi går igjennom på kurset, sammen med eksempler på hvor det kan blir brukt.
 
-Kursholdere kommer til å legge ut eksempler som dere kan bruke for å hente inspirasjon fra, i tillegg til ressurser som bilder.
+Kursholdere kommer til å legge ut eksempler på spill som dere kan bruke for å hente inspirasjon fra, i tillegg til ressurser som bilder og diverse.
 
 Etterhvert som deltagerne lager spill, kommer vi også til å legge lenke til deres repository på en egen side (så lenge deltageren ønsker det selvfølgelig)
 
@@ -20,6 +20,16 @@ Gjennom kurset kommer vi til å dokumetere hva vi går igjennom, og legge det in
 Dette gjøres for at man ikke trenger å være med fra starten av, og kan begynne fra starten på det første nivået.
 
 Deltagerne kommer også til å bruke GitHub for sine egne prosjekter, og det er et mål å lære seg å dokumentere arbeidet sitt for å kunne seinere gå igjennom hva som er blitt gjort.
+
+## Arbeidsområde
+
+Deltagerne kommer til å jobbe på sine egne prosjekter, og bruke da sin egen GitHub bruker og repository til å jobbe med prosjektet. Vi kommer til å gå igjennom det som man trenger å vite på GitHub for dette.
+
+Det er også mulighet til å jobbe sammen, hvis det er flere som ønsker å jobbe sammen for å lage et større spill med mer kompliserte funksjoner. Vi kommer da også til å gi den informasjonen dere trenger for å jobbe på en effektiv måte gjennom GitHub, som også gir dere erfaring for å jobbe med andre prosjekter i et team.
+
+Deltagerne står fritt til å velge hvilket program de skal kode med, men kursledere kommer til å bruke Stackblitz, samme program som ble brukt i Kodeloftet 1.
+
+Vi kommer også bare til å bruke HTML, CSS og Javascript, og ingen rammeverk eller andre kode språk.
 
 ## Annen info
 
