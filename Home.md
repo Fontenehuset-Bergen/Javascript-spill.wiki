@@ -24,8 +24,8 @@ Deltagerne kommer også til å bruke GitHub for sine egne prosjekter, og det er 
 ## Annen info
 
 * Vi holder til i 2. etasje på Fontenehuset Bergen hver onsdag og fredag, fra klokken 10:00 til 14:00.
-** Vi starter opp 21.05.25, og holder på i 3 måneder. 
-** Vi tar en pause i Juli, og begynner på igjennom i begynnelse av August. Huset er fortsatt åpent gjennom sommeren, så det er bare å bruke lokalet hvis ønskelig.
+  * Vi starter opp 21.05.25, og holder på i 3 måneder. 
+  * Vi tar en pause i Juli, og begynner på igjennom i begynnelse av August. Huset er fortsatt åpent gjennom sommeren, så det er bare å bruke lokalet hvis ønskelig.
 * I motsetning til Kodeloftet 1, blir det ikke faste undervisninger om spesifikke temaer, men vi kommer til å gå igjennom de mest brukte teknikkene, og gå sammen igjennom eventuelle problemer som dukker opp underveis.
 
 * Vi holder arbeidsmøter i starten av dagen, på lik linje med andre enehter på huset, både for å gi vite hva deltagerne jobber med, og gjøre det enklere å vite hvem som trenger hjelp til noe.
