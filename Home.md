@@ -34,8 +34,9 @@ Vi kommer også bare til å bruke HTML, CSS og Javascript, og ingen rammeverk el
 ## Annen info
 
 * Vi holder til i 2. etasje på Fontenehuset Bergen hver onsdag og fredag, fra klokken 10:00 til 14:00.
-  * Vi starter opp 21.05.25, og holder på i 3 måneder. 
+  * Vi starter opp 21.05.25, og holder på i 3 måneder, med siste kursdag 12.09.25
   * Vi tar en pause i Juli, og begynner på igjennom i begynnelse av August. Huset er fortsatt åpent gjennom sommeren, så det er bare å bruke lokalet hvis ønskelig.
+  * Selv om prosjektet kun varer til september, så betyr det ikke vi avslutter alt. Det kommer til å fortsette mer i bakgrunnen etter de 3 månedene er ferdig, sånn at framtidige deltagere på Kodeloftet 1, og andre som ønsker å være med, har muligheten til å lære det som vi lærer. 
 * I motsetning til Kodeloftet 1, blir det ikke faste undervisninger om spesifikke temaer, men vi kommer til å gå igjennom de mest brukte teknikkene, og gå sammen igjennom eventuelle problemer som dukker opp underveis.
 
 * Vi holder arbeidsmøter i starten av dagen, på lik linje med andre enehter på huset, både for å gi vite hva deltagerne jobber med, og gjøre det enklere å vite hvem som trenger hjelp til noe.
