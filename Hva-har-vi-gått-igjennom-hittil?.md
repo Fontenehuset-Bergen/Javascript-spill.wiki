@@ -12,3 +12,20 @@ Etter gjennomgang av opplegget, begynte vi å kode Stein Saks Papir. Dette var f
 
 Vi gikk steg for steg igjennom prosessen å kode det, med å første skrive elementene vi trenger i HTML, hente de fra HTML siden til Javascript siden, bygge opp koden for å få funksjonen, og deretter sende informasjonen tilbake til siden.
 
+Her er det vi gikk igjennom før lunsj, samme med kommentarer.
+
+[Github lenke til Stein Saks Papir før lunsj](https://github.com/Aquaday/Stein-Saks-Papir-f-r-lunsj)
+
+[Før lunsj Stackblitz](https://stackblitz.com/~/github.com/Aquaday/Stein-Saks-Papir-f-r-lunsj)
+
+#### Etter lunsj
+
+Etter lunsj, lå vi til litt ekstra funksjoner for å gjøre spillet litt mer interessant, med å legge til noe som teller antall ganger du vinner og taper, og legger til muligheten til å satse penger/poeng.
+
+[Etter lunsj GitHub](https://github.com/Aquaday/stein-saks-papir-etter-lunsj)
+
+[Etter lunsj Stackblitz](https://stackblitz.com/~/github.com/Aquaday/stein-saks-papir-etter-lunsj)
+
+
+
+
